@@ -1,0 +1,59 @@
+# PlatformIO
+.pio/
+.vscode/
+*.pyc
+
+# Build artifacts
+firmware/**/.pio/
+firmware/**/.vscode/
+firmware/**/build/
+firmware/**/dist/
+firmware/**/*.o
+firmware/**/*.elf
+firmware/**/*.bin
+
+# IDE files
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.a
+*.so
+*.dll
+*.exe
+
+# Logs
+*.log
+
+# Dependencies
+node_modules/
+packages/
+
+# Future .NET artifacts (when Phase 2 starts)
+src/**/bin/
+src/**/obj/
+*.user
+*.suo
+*.cache
+*.vs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Secrets (prevent committing credentials)
+**/secrets.h
+**/credentials.h
+
+# Working notes
+notes*.md
+docs/notes*.md
+
+# Documentation build
+docs/_build/
+docs/.doctrees/
